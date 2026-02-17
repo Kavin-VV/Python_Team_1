@@ -1,0 +1,78 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+/* FullCalendar Overrides for Amber Theme */
+.fc {
+  --fc-border-color: #e5e7eb;
+  --fc-button-text-color: #4b5563;
+  --fc-button-bg-color: #ffffff;
+  --fc-button-border-color: #e5e7eb;
+  --fc-button-hover-bg-color: #fffbeb;
+  --fc-button-hover-border-color: #fbbf24;
+  --fc-button-active-bg-color: #fef3c7;
+  --fc-button-active-border-color: #f59e0b;
+  --fc-event-bg-color: #f59e0b;
+  --fc-event-border-color: #f59e0b;
+  --fc-today-bg-color: #fffbeb;
+  font-family: inherit;
+}
+.fc .fc-toolbar-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+.fc .fc-button {
+  border-radius: 0.75rem;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+.fc .fc-button:focus {
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+}
+.fc .fc-col-header-cell-cushion {
+  padding: 1rem 0;
+  color: #6b7280;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+.fc .fc-daygrid-day-number {
+  padding: 0.5rem;
+  color: #374151;
+  font-weight: 500;
+}
+.fc-theme-standard td, .fc-theme-standard th {
+  border-color: #f3f4f6;
+}
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+/* Glassmorphism Utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
